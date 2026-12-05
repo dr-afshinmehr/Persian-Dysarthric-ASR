@@ -1,0 +1,15 @@
+dataset:
+  name: ua_speech
+  official_information: "https://speechtechnology.web.illinois.edu/uaspeech/"
+  manifest_schema: "pdasr-v2"
+  expected_source_audio:
+    container: wav
+    sample_rate_hz: null
+    channels: null
+    microphone_suffixes: "M2-M8; verify actual files"
+  split:
+    strategy: uaspeech_b1b3_b2
+    train_validation_pool: ["B1", "B3"]
+    test_blocks: ["B2"]
+    validation_fraction_of_b1_b3: 0.15  # 15% of B1+B3 pool; B2 is entirely test
+    grouping_unit: "speaker_id + block_id + word_id"

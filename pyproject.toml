@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "persian-dysarthric-asr"
+version = "0.3.0"
+description = "Speaker-dependent dysarthric ASR research framework for PDSDS and UA-Speech"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0", "soundfile>=0.12", "numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+asr = ["torch>=2.2", "transformers>=4.45", "datasets>=2.19", "accelerate>=0.29", "evaluate>=0.4"]
+llm = ["openai>=1.30"]
+all = ["torch>=2.2", "transformers>=4.45", "datasets>=2.19", "accelerate>=0.29", "evaluate>=0.4", "openai>=1.30"]
+
+[project.scripts]
+pdasr = "pdasr.cli:main"
+pdasr-scan-audio = "pdasr.audio.scan:main"
+pdasr-build-vocab = "pdasr.models.vocab:main"
+pdasr-remap-manifest = "pdasr.data.remap:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

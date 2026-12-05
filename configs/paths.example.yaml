@@ -1,0 +1,5 @@
+# Copy to configs/paths.local.yaml and edit locally. Never commit the local copy.
+datasets:
+  pdsds_root: "D:/datasets/PDSDS"
+  uaspeech_root: "D:/datasets/UA-Speech"
+workspace_root: "D:/pdasr-local"

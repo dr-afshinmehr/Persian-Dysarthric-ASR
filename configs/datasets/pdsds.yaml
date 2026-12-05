@@ -1,0 +1,25 @@
+dataset:
+  name: pdsds
+  website: "https://pdsds.ir"
+  manifest_schema: "pdasr-v2"
+  expected_source_audio:
+    container: wav
+    sample_rate_hz: 44100
+    channels: 2
+    declared_audio_bits_per_second: 320000
+    note: "Declared RecordRTC setting; actual WAV header/PCM data must be measured."
+  preprocessing:
+    target_sample_rate_hz: 16000
+    channel_policy: qc_select
+    denoise: false
+    trim_leading_trailing_silence: false
+  split:
+    train: 0.70
+    validation: 0.15
+    test: 0.15
+    strategy: pdsds_card_grouped
+  tasks:
+    default: prompted_task
+    card_96: counting
+    card_101: spontaneous
+    spontaneous_split_group: utterance_id

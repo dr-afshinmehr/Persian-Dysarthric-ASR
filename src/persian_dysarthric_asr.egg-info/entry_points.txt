@@ -1,0 +1,5 @@
+[console_scripts]
+pdasr = pdasr.cli:main
+pdasr-build-vocab = pdasr.models.vocab:main
+pdasr-remap-manifest = pdasr.data.remap:main
+pdasr-scan-audio = pdasr.audio.scan:main

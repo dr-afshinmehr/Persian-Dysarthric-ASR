@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and the relevant speech corpora."
+title: "Persian Dysarthric Automatic Speech Recognition (PDASR)"
+type: software
+authors:
+  - family-names: "Afshinmehr"
+    given-names: "Reza"
+version: 0.3.0
+date-released: 2026-12-05
+license: MIT

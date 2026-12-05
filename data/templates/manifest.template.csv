@@ -1,0 +1,1 @@
+dataset,utterance_id,speaker_id,audio_path,prompt_id,split_group,task_type,task_categories,card_id,take_id,transcript_reference,reference_text,reference_status,block_id,word_id,microphone_id,recording_group_id,source_sample_rate_hz,split,split_strategy,split_seed

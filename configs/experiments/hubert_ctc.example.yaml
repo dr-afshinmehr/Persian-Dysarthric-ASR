@@ -1,0 +1,21 @@
+model:
+  name: hubert_ctc
+  pretrained_model: "facebook/hubert-base-ls960"
+  sample_rate_hz: 16000
+  freeze_feature_encoder: true
+training:
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 4
+  learning_rate: 0.00003
+  num_train_epochs: 20
+  warmup_steps: 500
+  evaluation_strategy: "epoch"
+  save_strategy: "epoch"
+  seed: 42
+  fp16: true
+augmentation:
+  enabled: true
+  gain_db_range: [-2.0, 2.0]
+  noise_snr_db_range: [25.0, 40.0]
+  probability: 0.25
+  apply_to: train_only
